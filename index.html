@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="hi-Latn"><head><meta charset="utf-8">
+<title>Aayushknows roadmap</title>
+<meta name="description" content="DSA, system design aur agentic AI ka free roadmap, ek metro map me. Topic tick kar aur agla station dekh.">
+<meta property="og:title" content="Aayushknows roadmap">
+<meta property="og:description" content="DSA se agentic AI tak, ek hi route.">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111,#f4f4f2);--dim:light-dark(#555,#b3b7bf);--rule:light-dark(#d9d9d9,#343a44);--l0:#d9201a;--l1:#0a5cff;--l2:#00804a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1160px;margin:auto;padding-inline:max(16px,4vw)}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{padding-block:20px 32px}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:800;margin-bottom:24px}.top a{font-weight:600;padding-block:10px}
+.hero{display:grid;gap:24px}h1{font-size:clamp(34px,6vw,52px)}.hero p{color:var(--dim);margin-top:12px;max-width:46ch}
+#map{width:100%;height:auto;display:block}#map path{fill:none;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+#map text{font-weight:800;font-size:13px;fill:var(--ink)}#map .s{cursor:pointer}
+@media(min-width:860px){.hero{grid-template-columns:5fr 7fr;align-items:center}}
+.next{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;border-top:4px solid var(--ink);margin-top:24px;padding-top:18px}
+.next>div:first-child{flex:1 1 260px}.next b{display:block;font-size:24px;line-height:1.2;font-weight:800}
+.go{background:var(--ink);color:var(--bg);border:0;border-radius:8px;padding:0 20px;font-weight:800}
+.pace{display:flex;align-items:center;gap:10px}.pace button{width:44px;border:2px solid var(--ink);background:none;border-radius:50%;font-weight:800;font-size:20px;padding:0}
+</style>
+<header class="in">
+<div class="top"><span>Aayushknows</span><a href="https://www.instagram.com/aayushknows/">Instagram</a></div>
+<div class="hero"><div><h1>Ek route. DSA se agentic AI tak.</h1><p>Teeno ek saath mat shuru kar. Line by line chal, topic tick kar, aur station clear kar. Progress isi browser me save rehti hai.</p></div>
+<svg id="map" viewBox="0 0 360 244" role="img" aria-label="Metro map: DSA, phir system design, phir agentic AI"></svg></div>
+<div class="next"><div><span id="lab">Agla station</span><b id="nx"></b><span id="cnt"></span></div>
+<button class="go" id="go">Yahan se shuru kar</button>
+<div class="pace"><button id="less" aria-label="Kam topics">−</button><span id="pc" aria-live="polite"></span><button id="more" aria-label="Zyada topics">+</button></div></div>
+</header>
+<style>
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-block:1px solid var(--rule)}
+nav .in{display:flex;gap:4px;padding-block:6px}nav button{flex:1;border:0;background:none;border-radius:8px;font-weight:800;padding:6px;line-height:1.2}
+nav [aria-pressed=true]{background:var(--c);color:#fff}
+#band{scroll-margin-top:60px;background:var(--c);color:#fff;padding-block:32px}#band h2{font-size:clamp(32px,5vw,46px)}#band p{margin-top:10px;max-width:60ch}
+#band .bar{height:10px;border-radius:5px;background:#0005;margin-top:20px;overflow:hidden}#band i{display:block;height:100%;background:#fff;transition:width .3s}
+#q{width:100%;height:48px;margin-top:24px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);padding:0 14px}
+#list{padding-block:16px 48px}
+.st{position:relative;padding-left:44px;scroll-margin-top:72px}
+.st::before{content:"";position:absolute;left:11px;top:0;bottom:0;width:9px;background:var(--c)}
+.st:first-child::before{top:30px}.st:last-child::before{bottom:calc(100% - 34px)}
+.st::after{content:"";box-sizing:border-box;position:absolute;left:3px;top:20px;width:25px;height:25px;border-radius:50%;border:5px solid var(--ink);background:var(--bg)}
+.st.ok::after{background:var(--ink)}
+summary{display:flex;justify-content:space-between;gap:12px;align-items:baseline;list-style:none;cursor:pointer;padding-block:16px}summary::-webkit-details-marker{display:none}
+summary h3{font-size:21px;line-height:1.25;font-weight:800}summary span{color:var(--dim);white-space:nowrap;flex:none}
+.body{padding-bottom:20px}.body label{display:flex;gap:12px;align-items:center;min-height:44px;border-top:1px solid var(--rule);padding-block:6px;cursor:pointer}
+.body input{width:22px;height:22px;flex:none;accent-color:var(--c)}.body input:checked+span{color:var(--dim);text-decoration:line-through}
+.task{border-top:1px solid var(--rule);padding-top:12px}.task a{display:inline-block;padding-block:10px;font-weight:600}
+footer{background:#111;color:#fff;padding-block:36px}footer .in{display:grid;gap:14px}footer h2{font-size:30px}footer button{justify-self:start;background:none;border:2px solid #fff;border-radius:8px;padding:0 18px;font-weight:600}
+</style>
+<nav aria-label="Lines"><div class="in" id="tabs"></div></nav>
+<section id="band"><div class="in"><h2 id="bt"></h2><p id="bp"></p><div class="bar"><i id="bi"></i></div><p id="bc"></p></div></section>
+<main class="in"><input id="q" type="search" placeholder="Topic dhoondh: graphs, Kafka, RAG" aria-label="Topic dhoondh"><div id="list"></div></main>
+<footer><div class="in"><h2>Roz thoda, par roz.</h2><p>Atak gaya? <a href="https://www.instagram.com/aayushknows/">@Aayushknows</a> par DM kar.</p><button id="reset">Progress reset kar</button></div></footer>
+<script>{
+// Station: [id, name, subtopics separated by |, "station clear" task]
+const L=[
+{h:'dsa',n:'DSA',p:'Ek language pakad aur pattern se padh. Har station par pehle khud 30 minute try kar, phir solution dekh.',s:[
+['base','Complexity aur basics','Big O: time aur space|Recursion ka call stack|Language ki built-in collections|Constraints dekh kar approach chunna','Kisi bhi loop ya recursion ki complexity bol kar samjha de.'],
+['arr','Arrays aur hashing','Prefix sum|Hash map se frequency count|Kadane ka algorithm|Matrix traversal|Intervals merge karna','Solve: Two Sum, Group Anagrams, Product of Array Except Self, Merge Intervals.'],
+['ptr','Two pointers aur sliding window','Dono end se pointers|Fast aur slow pointer|Fixed size window|Variable size window','Solve: 3Sum, Container With Most Water, Longest Substring Without Repeating Characters.'],
+['bs','Binary search','Sorted array par search|Lower aur upper bound|Rotated array|Answer par binary search','Solve: Search in Rotated Sorted Array, Koko Eating Bananas.'],
+['ll','Linked list, stack, queue','List reverse karna|Cycle detection|Monotonic stack|Queue aur deque|LRU cache ka design','Solve: Reverse Linked List, Daily Temperatures, LRU Cache.'],
+['tree','Trees aur BST','DFS: pre, in, post order|BFS level order|Height aur diameter|BST ki properties|Lowest common ancestor|Trie','Solve: Diameter of Binary Tree, Validate BST, Implement Trie.'],
+['heap','Heap aur greedy','Priority queue|Top K pattern|Do heaps se median|Greedy kab sahi hota hai','Solve: Kth Largest Element, Merge K Sorted Lists, Jump Game.'],
+['back','Backtracking','Subsets|Permutations|Combination sum|Pruning','Solve: Subsets, Combination Sum, Word Search, N-Queens.'],
+['graph','Graphs','Adjacency list|BFS aur DFS|Topological sort|Union find|Dijkstra|Minimum spanning tree','Solve: Number of Islands, Course Schedule, Network Delay Time.'],
+['dp','Dynamic programming','Memoization se tabulation|1D DP|Grid DP|Knapsack|LIS aur LCS|State khud define karna','Solve: Coin Change, Longest Common Subsequence, Partition Equal Subset Sum.']]},
+{h:'system-design',n:'System design',p:'Definition mat rat. Har cheez par pooch: yeh kaunsi problem solve karti hai, aur badle me kya cost hai?',s:[
+['req','Requirements aur estimation','Functional aur non-functional requirements|Users se requests per second nikalna|Storage estimate|Latency aur throughput|Availability ke nines','10 lakh daily users wali app ka QPS aur storage paper par nikaal.'],
+['net','Network aur APIs','DNS se response tak ka safar|HTTP, TLS aur TCP|REST aur gRPC|WebSocket aur SSE|Pagination aur idempotency','Ek payment API design kar jo double tap par do baar paisa na kaate.'],
+['scale','Scaling aur load balancing','Vertical aur horizontal scaling|Stateless servers|Load balancing algorithms|CDN|API gateway','Ek server wali app ko 10 servers tak le ja, diagram ke saath.'],
+['db','Databases','SQL ya NoSQL ka faisla|ACID aur transactions|Indexes aur B+ tree|Replication aur lag|Sharding aur shard key|CAP theorem','Instagram jaisi app ke liye schema aur shard key chun, reason ke saath.'],
+['cache','Caching','Cache-aside|Write-through aur write-back|TTL aur invalidation|LRU aur LFU eviction|Cache stampede','URL shortener design kar aur bata cache kahan lagega.'],
+['mq','Queues aur events','Sync ya async|Kafka: topics, partitions, consumer groups|At-least-once delivery|Dead letter queue|Outbox pattern','Notification system design kar jo message kho na de.'],
+['rel','Reliability','Timeouts, retries, backoff|Circuit breaker|Rate limiting|Logs, metrics, traces|Saga pattern','Rate limiter design kar aur token bucket code kar.'],
+['lld','Low level design','SOLID|Factory, strategy, observer|Class diagram|Thread safety aur locks','Parking lot ka code likh jisme naya vehicle type jodna aasan ho.'],
+['case','Poore systems','Chat app|News feed|Video streaming|Ride booking|Ticket booking me concurrency','Har system 45 minute me kisi dost ko bol kar samjha.']]},
+{h:'agentic-ai',n:'Agentic AI',p:'Framework baad me. Pehle ek agent loop khud likh, tab samajh aayega framework andar kya karta hai.',s:[
+['llm','LLM ki basics','Tokens aur context window|Temperature|Embeddings kya hain|Hallucination kyun hota hai|Cost aur latency','Do models par same prompt chala aur cost, speed, quality compare kar.'],
+['prompt','Prompting aur structured output','System prompt|Few-shot examples|JSON schema output|Output validate aur retry karna','Resume se clean JSON nikalne wala script bana.'],
+['rag','RAG','Chunking|Vector database|Hybrid search|Reranking|Sources ke saath jawab|Retrieval quality naapna','Apne college notes par sawaal-jawab bot bana jo source bhi dikhaye.'],
+['tool','Tool calling','Tool ka schema aur description|Model tool kaise chunta hai|Tool errors handle karna|Parallel tool calls','Model ko calculator aur weather API de.'],
+['loop','Agent loop','Reason, act, observe|Stop condition aur step limit|Planning|Bina framework ke loop likhna|Workflow kab agent se behtar hai','Bina framework ke agent likh jo teen tools use kare.'],
+['mem','Memory aur context','Short-term memory|Long-term memory|Purani chat summarise karna|Sirf zaroori context bhejna','Agent ko agle session me user ki pasand yaad rakhwa.'],
+['mcp','MCP aur frameworks','MCP server aur client|Tools, resources, prompts|LangGraph jaisa graph framework|Framework kab nahi chahiye','Apna chhota MCP server bana aur kisi client se jod.'],
+['multi','Multi-agent systems','Orchestrator aur workers|Handoff|Human approval|Kab ek hi agent kaafi hai','Research agent bana: ek dhoondhe, ek likhe, ek check kare.'],
+['prod','Production','Evals|Tracing|Prompt injection se bachav|Tool permissions|Cost limit aur caching|Deployment','Apna agent deploy kar, 20 test cases aur live demo ke saath.']]}];
+const $=i=>document.getElementById(i),K='aayushknows-roadmap';
+let done={},pace=3,cur=0,open=null;
+try{const v=JSON.parse(localStorage.getItem(K));if(v){done=v.done||{};pace=v.pace||3}}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify({done,pace}))}catch(e){}};
+const S=L.flatMap((l,i)=>l.s.map(s=>({l:i,id:s[0],n:s[1],t:s[2].split('|'),k:s[3]})));
+const num=s=>s.t.filter((_,i)=>done[s.id+i]).length,ok=s=>num(s)===s.t.length,sum=a=>a.reduce((x,s)=>[x[0]+num(s),x[1]+s.t.length],[0,0]);
+const nxt=()=>S.find(s=>!ok(s));
+const P=['M24 50H300L324 74V94','M324 94V104L300 128H60L36 152V172','M36 172V182L60 206H336'];
+$('map').innerHTML=P.map((d,i)=>`<path d="${d}" stroke="var(--l${i})"/>`).join('')+[[24,28],[60,106],[60,184]].map((p,i)=>`<text x="${p[0]}" y="${p[1]}">${L[i].n}</text>`).join('')+'<text x="340" y="234" text-anchor="end">Interview ready</text>';
+const paths=[...$('map').querySelectorAll('path')],dots=S.map(s=>{const a=S.filter(x=>x.l===s.l),p=paths[s.l],q=p.getPointAtLength(p.getTotalLength()*(a.indexOf(s)+.4)/a.length);
+ const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',q.x);c.setAttribute('cy',q.y);c.setAttribute('class','s');c.style.stroke='var(--ink)';c.innerHTML='<title>'+s.n+'</title>';c.onclick=()=>jump(s);$('map').append(c);return c});
+function stats(){const n=nxt(),[d,t]=sum(S);
+ dots.forEach((c,i)=>{const h=S[i]===n;c.setAttribute('r',h?10:6);c.style.strokeWidth=h?4:2.5;c.style.fill=ok(S[i])?'var(--ink)':'var(--bg)'});
+ $('lab').textContent=n?'Agla station, '+L[n.l].n+' line':'Poora route clear';$('nx').textContent=n?n.n:'Ab mock interviews de';
+ $('cnt').textContent=`${d} / ${t} topics done`;$('go').hidden=!n;$('go').textContent=d?'Yahan se continue kar':'Yahan se shuru kar';
+ $('pc').textContent=`Roz ${pace} topic: ${Math.ceil((t-d)/pace)} din baaki`;
+ const [a,b]=sum(S.filter(s=>s.l===cur));$('bi').style.width=a/b*100+'%';$('bc').textContent=`${a} / ${b} topics done`}
+function draw(){const q=$('q').value.trim().toLowerCase();
+ document.documentElement.style.setProperty('--c',`var(--l${cur})`);
+ $('tabs').innerHTML=L.map((l,i)=>`<button data-i="${i}" aria-pressed="${i===cur}">${l.n}</button>`).join('');
+ $('bt').textContent=L[cur].n;$('bp').textContent=L[cur].p;
+ const a=S.filter(s=>q?(s.n+' '+s.t.join(' ')+' '+s.k).toLowerCase().includes(q):s.l===cur);
+ $('list').innerHTML=a.map(s=>`<details class="st ${ok(s)?'ok':''}" id="st-${s.id}" style="--c:var(--l${s.l})" ${q||s.id===open?'open':''}><summary><h3>${s.n}</h3><span>${num(s)} / ${s.t.length}</span></summary><div class="body">${s.t.map((t,i)=>`<label><input type="checkbox" id="${s.id}${i}" ${done[s.id+i]?'checked':''}><span>${t}</span></label>`).join('')}<div class="task"><b>Station clear karne ke liye:</b> ${s.k}<br><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(s.n+' '+L[s.l].n+' hindi')}">YouTube par videos dekh</a></div></div></details>`).join('')||'<p>Yeh topic nahi mila. Koi aur word try kar.</p>';stats()}
+function line(i,s){cur=i;open=(s||S.find(x=>x.l===i&&!ok(x))||{}).id;$('q').value='';draw()}
+function jump(s){line(s.l,s);$('st-'+s.id).scrollIntoView({block:'start'})}
+$('go').onclick=()=>jump(nxt());
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){line(+b.dataset.i);history.replaceState(null,'','#'+L[cur].h);$('band').scrollIntoView()}};
+$('q').oninput=draw;
+$('less').onclick=()=>{pace=Math.max(1,pace-1);save();stats()};$('more').onclick=()=>{pace=Math.min(10,pace+1);save();stats()};
+$('list').onchange=e=>{const c=e.target;if(c.checked)done[c.id]=1;else delete done[c.id];save();const d=c.closest('details'),s=S.find(x=>'st-'+x.id===d.id);d.classList.toggle('ok',ok(s));d.querySelector('summary span').textContent=`${num(s)} / ${s.t.length}`;stats()};
+let old=null;$('reset').onclick=()=>{if(old){done=old;old=null}else{old=done;done={}}$('reset').textContent=old?'Undo kar':'Progress reset kar';save();draw()};
+const route=()=>{const i=L.findIndex(l=>'#'+l.h===location.hash);line(i<0?(nxt()||S[0]).l:i)};
+addEventListener('hashchange',route);route();
+}</script></body></html>
